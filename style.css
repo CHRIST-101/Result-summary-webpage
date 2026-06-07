@@ -1,0 +1,158 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-size: 18px;
+    background-color: hsl(241, 100%, 89%);
+}
+.outer-box{
+    background-color: #fff;
+    border-radius: 5%;
+    box-shadow: 10px 10px 8px #888888;
+    width: 50%;
+    margin: auto;
+    display: flex;
+    margin-top: 6%;
+    
+}
+.first-box{
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    background-color:hsl(252, 100%, 67%) ;
+    border-radius: 5%;
+}
+.second-box{
+    
+    width: 50%;
+    margin: auto;
+    padding: 25px;
+    background-color:  hsl(0, 0%, 100%);
+    border-radius: 5%;
+}
+.first-para{
+    color:hsla(0, 0%, 100%, 0.767) ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+    position: relative;
+    top: 20px;
+    
+}
+ .inner-box{
+    border-radius: 50%;
+    width: 160px;
+    height: 160px;
+    margin: auto;
+    background-color:hsla(256, 72%, 46%, 1);
+    position: relative;
+    bottom: 20px;
+}
+.second-para{
+    color:hsl(0, 0%, 100%) ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    position: relative;
+    top: 42px;
+}
+.span1{
+    color:hsla(0, 0%, 100%, 0.575) ;
+    font-size: 12px;
+    position: relative;
+    bottom: 29px;
+}
+.head-great{
+    color:hsl(0, 0%, 100%) ;
+    font-weight:700;
+    font-size: 35px;
+}
+.forth-para{
+    color: hsl(0, 0%, 100%);
+    margin-bottom: 40px;
+}
+.first-table{
+    border-radius: 29px;
+    background-color: hsla(0, 100%, 67%, 0.404);
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+} 
+.react-para{
+    color: hsl(0, 100%, 67%);
+}
+.first-table1{
+    border-radius: 29px;
+    background-color: hsla(39, 100%, 56%, 0.329);
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+} 
+.memory-para{
+    color: hsl(39, 100%, 56%);
+}
+.first-table2{
+    border-radius: 29px;
+    background-color: hsla(166, 100%, 37%, 0.281);
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+} 
+.verbal-para{
+    color: hsl(166, 100%, 37%);
+}
+.first-table3{
+    border-radius: 29px;
+    background-color: hsla(234, 85%, 45%, 0.37);
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+} 
+.visual-para{
+    color: hsl(234, 85%, 45%);
+}
+.table-para2{
+    position: relative;
+    right: 15px;
+}
+.love-div{
+    width: 35%;
+    display: flex;
+    justify-content: space-evenly;
+}
+.last-table{
+   border: 1px solid #000; 
+   text-align: center;
+   border-radius: 70px;
+   background-color: hsl(224, 30%, 27%);
+}
+.last-para{
+    color: #fff;
+}
+.head-summary{
+    position: relative;
+    bottom: 16px;
+}
+.num-span{
+    color: hsl(221, 100%, 96%) ;
+}
+
+@media screen and (max-width : 1024px) {
+    .outer-box{
+        display: block;
+    }
+    .first-box{
+        width: 100%;
+    }
+    .forth-para{
+        margin-bottom: 0px;
+    }
+    .second-box{
+        width: 100%;
+    }
+}
+
+@media screen and (max-width : 720px) {
+    .outer-box{
+        width: 100%;
+    }
+}
